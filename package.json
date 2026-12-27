@@ -1,0 +1,10 @@
+{
+  "private": true,
+  "scripts": {
+    "test": "node verify.cjs"
+  },
+  "dependencies": {
+    "webpack": "5.114.4",
+    "minimizer-webpack-plugin": "5.16.2"
+  }
+}
